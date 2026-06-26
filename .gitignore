@@ -1,0 +1,20 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Kernel module — giữ .ko, bỏ file trung gian ──────────────────────────────
+*.o
+*.mod
+*.mod.c
+*.order
+*.symvers
+.tmp_versions/
+.*.cmd
+
+# ── Buildroot — tự clone theo setup.sh ───────────────────────────────────────
+Bai2/buildroot/
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+.DS_Store
